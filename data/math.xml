@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mathRepository version="1.0">
+  <track id="math-numbers" title="Numbers &amp; Arithmetic" level="Foundational">
+    <unit id="num-place-value" title="Place Value &amp; Base Systems">
+      <concept id="c-decimal-origin">
+        <summary>Positional notation, role of zero (ṣifr), and algorithmic arithmetic operations.</summary>
+      </concept>
+      <drills count="5" type="calculation"/>
+    </unit>
+    <unit id="num-primes" title="Divisibility &amp; Prime Numbers">
+      <concept id="c-prime-factorization">
+        <summary>Fundamental Theorem of Arithmetic and prime factorization methods.</summary>
+      </concept>
+    </unit>
+  </track>
+  <track id="math-algebra" title="Algebra &amp; Equations" level="Intermediate">
+    <unit id="alg-linear" title="Linear Equations &amp; Systems">
+      <concept id="c-restoration-reduction">
+        <summary>al-Jabr (restoration) and al-Muqābala (balancing/reduction) algebraic axioms.</summary>
+      </concept>
+      <drills count="4" type="equation-solving"/>
+    </unit>
+    <unit id="alg-polynomials" title="Quadratic Expressions &amp; Roots">
+      <concept id="c-quadratic-geometry">
+        <summary>Completing the square, geometrical proofs of quadratic solutions.</summary>
+      </concept>
+    </unit>
+  </track>
+</mathRepository>

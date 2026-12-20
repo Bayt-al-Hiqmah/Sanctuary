@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quranRepository version="1.0">
+  <verses>
+    <verse id="q-96-1-5" surah="96" surahName="Al-Alaq" ayah="1-5" type="Makki" revelationRank="1">
+      <arabic>اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝ خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ ۝ اقْرَأْ وَرَبُّكَ الْأَكْرَمُ ۝ الَّذِي عَلَّمَ بِالْقَلَمِ ۝ عَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ</arabic>
+      <translation>Recite in the name of your Lord who created—created man from a clinging substance. Recite, and your Lord is the most Generous—who taught by the pen—taught man that which he knew not.</translation>
+    </verse>
+    <verse id="q-2-124" surah="2" surahName="Al-Baqarah" ayah="124" type="Madani" revelationRank="87">
+      <arabic>وَإِذِ ابْتَلَىٰ إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ فَأَتَمَّهُنَّ ۖ قَالَ إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامًا ۖ قَالَ وَمِن ذُرِّيَّتِي ۖ قَالَ لَا يَنَالُ عَهْدِي الظَّالِمِينَ</arabic>
+      <translation>And [mention] when Abraham was tried by his Lord with commands and he fulfilled them. [Allah] said, "Indeed, I will make you a leader for the people." [Abraham] said, "And of my descendants?" [Allah] said, "My covenant does not include the wrongdoers."</translation>
+    </verse>
+    <verse id="q-4-164" surah="4" surahName="An-Nisa" ayah="164" type="Madani" revelationRank="92">
+      <arabic>وَكَلَّمَ اللَّهُ مُوسَىٰ تَكْلِيمًا</arabic>
+      <translation>And Allah spoke to Moses with [direct] speech.</translation>
+    </verse>
+    <verse id="q-17-1" surah="17" surahName="Al-Isra" ayah="1" type="Makki" revelationRank="50">
+      <arabic>سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ</arabic>
+      <translation>Exalted is He who took His Servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa, whose surroundings We have blessed.</translation>
+    </verse>
+    <verse id="q-6-79" surah="6" surahName="Al-An'am" ayah="79" type="Makki" revelationRank="55">
+      <arabic>إِنِّي وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا ۖ وَمَا أَنَا مِنَ الْمُشْرِكِينَ</arabic>
+      <translation>Indeed, I have turned my face toward He who originated the heavens and the earth, inclining toward truth, and I am not of those who associate others with Allah.</translation>
+    </verse>
+  </verses>
+</quranRepository>

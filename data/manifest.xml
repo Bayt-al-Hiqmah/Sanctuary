@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest version="1.0">
+  <modules>
+    <!-- Curriculum View -->
+    <module id="curriculum-foundations" view="curriculum" subject="Foundations" file="data/curriculum.xml" badge="Core Syllabus" order="1">
+      <title>Islamic Knowledge Framework</title>
+      <description>Foundational curriculum mapping core Islamic sciences, stages, and sub-header study tracks.</description>
+    </module>
+    <!-- Islamic Studies View -->
+    <module id="seerah" view="islamic-modules" subject="Seerah" file="data/seerah.xml" badge="Interactive Map" order="1">
+      <title>Prophetic Seerah &amp; Chronology</title>
+      <description>13 interactive map pins and 32 milestones linked to canonical Qur'an and Hadith IDs.</description>
+    </module>
+    <module id="anbiya" view="islamic-modules" subject="Anbiya" file="data/anbiya.xml" badge="Prophetic Arcs" order="2">
+      <title>Qiṣaṣ al-Anbiyā' &amp; Mi'raj</title>
+      <description>Mi'raj prophetic encounters, structural matrices, and Ibrahim's four life arcs.</description>
+    </module>
+    <module id="aqeedah" view="islamic-modules" subject="Theology" file="data/aqeedah.xml" badge="Theology" order="3">
+      <title>Comparative 'Aqīdah Schools</title>
+      <description>Structured comparative theological analysis across Sunni schools of thought.</description>
+    </module>
+    <module id="dalail" view="islamic-modules" subject="Dalail" file="data/dalail.xml" badge="6 Units" order="4">
+      <title>Dalā'il al-Nubuwwah</title>
+      <description>Six classical modules covering proofs and signs of Prophethood.</description>
+    </module>
+    <module id="tamkeen" view="islamic-modules" subject="Civics" file="data/tamkeen.xml" badge="Governance" order="5">
+      <title>Al-Tamkeen Governance &amp; Civics</title>
+      <description>Four institutional domains and community compliance checklists.</description>
+    </module>
+    <!-- STEM &amp; Inquiry View -->
+    <module id="math-numbers" view="stem" subject="Mathematics" file="data/math.xml" badge="Arithmetic" order="1">
+      <title>Numbers &amp; Arithmetic</title>
+      <description>Foundations of number systems, place-value systems, primes, and mental calculation.</description>
+    </module>
+    <module id="math-algebra" view="stem" subject="Mathematics" file="data/math.xml" badge="Algebra" order="2">
+      <title>Algebra &amp; Equations</title>
+      <description>Linear expressions, polynomial operations, systems of equations, and historical roots.</description>
+    </module>
+    <module id="science-origins" view="stem" subject="Science" file="data/science.xml" badge="Biology" order="3">
+      <title>Human Origins &amp; Biology</title>
+      <description>Embryological stages, biological models, and synthesis with revelation.</description>
+    </module>
+    <module id="science-astronomy" view="stem" subject="Science" file="data/science.xml" badge="Astronomy" order="4">
+      <title>Astronomy &amp; Astrophysics</title>
+      <description>Celestial motion, Islamic observational heritage, and contemporary cosmological models.</description>
+    </module>
+    <!-- Research View -->
+    <module id="root-lexicon" view="research" subject="Linguistics" file="data/lexicon.xml" badge="Lexicon Studio" order="1">
+      <title>Triconsonantal Root &amp; Lexicon Studio</title>
+      <description>Classical Arabic morphological roots, semantic fields, and cross-surah concordance.</description>
+    </module>
+    <module id="revelation-matrices" view="research" subject="Analytics" file="data/matrices.xml" badge="Matrix Engine" order="2">
+      <title>Quranic Structural Matrices</title>
+      <description>Symmetrical ring structures, thematic pairings, and cross-module recall analytics.</description>
+    </module>
+  </modules>
+</manifest>
