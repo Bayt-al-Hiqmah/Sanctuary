@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<aqeedah_module id="comparative-aqeedah" version="1.0" default_lang="en">
+<aqeedahmodule id="comparative-aqeedah" version="1.0" default_lang="en">
   <metadata>
     <title en="Comparative 'Aqīdah &amp; Methodology" ar="العَقِيدَةُ وَالمَنَاهِجُ العِلْمِيَّة" />
     <subtitle en="Foundations of Belief, Epistemology &amp; Methodological Frameworks" ar="أُصُولُ الإِيمَانِ وَقَوَاعِدُ الِاسْتِدْلَالِ" />
@@ -91,4 +91,4 @@
       <explanation en="Kasb explains how a person acquires voluntary actions and bears accountability while Allah remains the Creator of all things." ar="الكَسْبُ يُبَيِّنُ كَيْفَ يَكْتَسِبُ العَبْدُ فِعْلَهُ وَيُحَاسَبُ عَلَيْهِ مَعَ كَوْنِ اللَّهِ خَالِقًا لِكُلِّ شَيْءٍ." />
     </item>
   </quiz>
-</aqeedah_module>
+</aqeedahmodule>
