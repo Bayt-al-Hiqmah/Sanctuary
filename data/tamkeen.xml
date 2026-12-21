@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alTamkeen>
+  <pillars>
+    <pillar key="knowledge" index="0" badge="Pillar 01 • Epistemic Grounding" tabLabel="01 • Knowledge">
+      <title>Pillar 01: Structured Knowledge &amp; Methodological Literacy</title>
+      <arabicTitle>التَّمْكِينُ العِلْمِيُّ وَالمَنْهَجِيُّ</arabicTitle>
+      <summary>Building durable intellectual clarity by pairing primary scriptural literacy and Arabic root precision with verified historical and empirical inquiry.</summary>
+      <practices>
+        <item>
+          <tag>Primary Sources</tag>
+          <heading>Direct Engagement with Qur'ān, Sunnah &amp; Verified Texts</heading>
+          <detail>Prioritizing authenticated citations, chains of transmission, and context over second-hand summaries or unverified claims.</detail>
+          <ref>Qur'ān 17:36; Ṣaḥīḥ Muslim (Muqaddimah)</ref>
+        </item>
+        <item>
+          <tag>Linguistic Precision</tag>
+          <heading>Triconsonantal Root &amp; Semantic Study (Ṣarf)</heading>
+          <detail>Tracing key Qur'anic and classical concepts to their Arabic roots to prevent superficial translation misunderstandings.</detail>
+          <ref>Ibn Fāris, Maqāyīs al-Lughah</ref>
+        </item>
+        <item>
+          <tag>Empirical Stewardship</tag>
+          <heading>Harmonizing Sacred Revelation &amp; Natural Observation</heading>
+          <detail>Studying astronomy, earth history, and human origins with intellectual honesty and wonder at creation's order.</detail>
+          <ref>Qur'ān 3:190–191; 41:53</ref>
+        </item>
+      </practices>
+      <arabicAnchor>
+        <arabic>وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ ۚ إِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ أُولَٰئِكَ كَانَ عَنْهُ مَسْئُولًا</arabic>
+        <ref>Qur'ān 17:36 (Sūrat al-Isrā')</ref>
+        <translation>And do not pursue that of which you have no knowledge. Indeed, the hearing, the sight, and the heart—about all those one will be questioned.</translation>
+        <roots>
+          <root word="عِلْمٌ" root="ع - ل - م" meaning="verified knowledge, certainty, clear comprehension" />
+          <root word="الْفُؤَادَ" root="ف - أ - د" meaning="the discerning heart, seat of intellect and conscience" />
+        </roots>
+      </arabicAnchor>
+    </pillar>
+
+    <pillar key="character" index="1" badge="Pillar 02 • Moral &amp; Civic Integrity" tabLabel="02 • Character">
+      <title>Pillar 02: Moral &amp; Civic Character (Tazkiyah &amp; Adab)</title>
+      <arabicTitle>التَّمْكِينُ الخُلُقِيُّ وَالأَمَانَةُ</arabicTitle>
+      <summary>Translating conviction into consistent daily truthfulness (ṣidq), trustworthiness (amānah), emotional self-mastery (ḥilm), and justice even under pressure.</summary>
+      <practices>
+        <item>
+          <tag>Truthfulness &amp; Trust</tag>
+          <heading>Fulfilling Covenants &amp; Commitments (Amānah)</heading>
+          <detail>Honoring words, contracts, time, and responsibilities in private and public life without double standards.</detail>
+          <ref>Qur'ān 4:58; 23:8; Ṣaḥīḥ al-Bukhārī #33</ref>
+        </item>
+        <item>
+          <tag>Self-Mastery</tag>
+          <heading>Patience (Ṣabr) &amp; Restraint in Disagreement</heading>
+          <detail>Responding to provocation with measured wisdom, fair speech, and scholarly etiquette (adab al-ikhtilāf).</detail>
+          <ref>Qur'ān 41:34; 16:125</ref>
+        </item>
+        <item>
+          <tag>Equitable Justice</tag>
+          <heading>Standing Firm for Fairness (Qisṭ)</heading>
+          <detail>Upholding objectivity and justice regardless of personal affinity or social pressure.</detail>
+          <ref>Qur'ān 4:135; 5:8</ref>
+        </item>
+      </practices>
+      <arabicAnchor>
+        <arabic>يَا أَيُّهَا الَّذِينَ آمَنُوا كُونُوا قَوَّامِينَ لِلَّهِ شُهَدَاءَ بِالْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا</arabic>
+        <ref>Qur'ān 5:8 (Sūrat al-Mā'idah)</ref>
+        <translation>O you who have believed, be persistently standing firm for Allah, witnesses in justice, and do not let the hatred of a people prevent you from being just.</translation>
+        <roots>
+          <root word="قَوَّامِينَ" root="ق - و - م" meaning="steadfast upholders, standing upright and consistent" />
+          <root word="بِالْقِسْطِ" root="ق - س - ط" meaning="equity, balanced justice, fair proportion" />
+        </roots>
+      </arabicAnchor>
+    </pillar>
+
+    <pillar key="service" index="2" badge="Pillar 03 • Family &amp; Community Stewardship" tabLabel="03 • Stewardship">
+      <title>Pillar 03: Family &amp; Community Stewardship (Khidmah &amp; Iṣlāḥ)</title>
+      <arabicTitle>التَّمْكِينُ المُجْتَمَعِيُّ وَالإِصْلَاحُ</arabicTitle>
+      <summary>Channeling knowledge and character into constructive service—strengthening families, supporting learners, and building resilient, ethical communities.</summary>
+      <practices>
+        <item>
+          <tag>Kinship &amp; Household</tag>
+          <heading>Nurturing Compassion &amp; Responsibility at Home</heading>
+          <detail>Establishing mercy, consultation, and ethical mentorship within one's immediate family and household.</detail>
+          <ref>Qur'ān 30:21; 66:6; Sunan al-Tirmidhī #3895</ref>
+        </item>
+        <item>
+          <tag>Beneficial Knowledge</tag>
+          <heading>Teaching, Mentoring &amp; Open Educational Waqf</heading>
+          <detail>Sharing verified knowledge generously and creating accessible study resources that outlive the individual.</detail>
+          <ref>Ṣaḥīḥ Muslim #1631 (Ṣadaqah Jāriyah)</ref>
+        </item>
+        <item>
+          <tag>Civic Contribution</tag>
+          <heading>Practical Benevolence &amp; Social Repair (Iṣlāḥ)</heading>
+          <detail>Alleviating hardship, reconciling disputes, and contributing excellence (iḥsān) in one's profession and neighborhood.</detail>
+          <ref>Qur'ān 2:195; 49:9–10</ref>
+        </item>
+      </practices>
+      <arabicAnchor>
+        <arabic>وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ</arabic>
+        <ref>Qur'ān 5:2 (Sūrat al-Mā'idah)</ref>
+        <translation>And cooperate in righteousness and piety, but do not cooperate in sin and aggression.</translation>
+        <roots>
+          <root word="وَتَعَاوَنُوا" root="ع - و - ن" meaning="mutual assistance, cooperative support, shared effort" />
+          <root word="الْبِرِّ" root="ب - ر - ر" meaning="expansive goodness, dutifulness, ethical integrity" />
+        </roots>
+      </arabicAnchor>
+    </pillar>
+
+    <pillar key="resilience" index="3" badge="Pillar 04 • Spiritual Anchoring &amp; Steadfastness" tabLabel="04 • Steadfastness">
+      <title>Pillar 04: Spiritual Anchoring &amp; Steadfastness (Thabāt)</title>
+      <arabicTitle>التَّمْكِينُ الرُّوحِيُّ وَالثَّبَاتُ</arabicTitle>
+      <summary>Sustaining inner clarity, gratitude, and resilience through consistent worship, reflection (tadabbur), and reliance upon Allah (tawakkul).</summary>
+      <practices>
+        <item>
+          <tag>Daily Rhythm</tag>
+          <heading>Consistent Prayer, Dhikr &amp; Qur'anic Reflection</heading>
+          <detail>Anchoring daily schedules around regular prayer, mindful remembrance, and measured contemplation of scripture.</detail>
+          <ref>Qur'ān 13:28; 29:45; 38:29</ref>
+        </item>
+        <item>
+          <tag>Balanced Reliance</tag>
+          <heading>Combining Diligent Effort with Tawakkul</heading>
+          <detail>Taking thorough practical means while entrusting outcomes to divine wisdom without anxiety or complacency.</detail>
+          <ref>Qur'ān 3:159; Sunan al-Tirmidhī #2517</ref>
+        </item>
+        <item>
+          <tag>Gratitude &amp; Accountability</tag>
+          <heading>Self-Accounting (Muḥāsabah) &amp; Shukr</heading>
+          <detail>Regularly reviewing one's intentions, habits, and priorities to maintain sincerity (ikhlāṣ) and steady growth.</detail>
+          <ref>Qur'ān 14:7; 59:18</ref>
+        </item>
+      </practices>
+      <arabicAnchor>
+        <arabic>وَلَقَدْ مَكَّنَّاكُمْ فِي الْأَرْضِ وَجَعَلْنَا لَكُمْ فِيهَا مَعَايِشَ ۗ قَلِيلًا مَّا تَشْكُرُونَ</arabic>
+        <ref>Qur'ān 7:10 (Sūrat al-A'rāf)</ref>
+        <translation>And We have certainly established you upon the earth and made for you therein ways of livelihood. Little are you grateful.</translation>
+        <roots>
+          <root word="مَكَّنَّاكُمْ" root="م - ك - ن" meaning="to establish firmly, empower, grant capacity and stewardship" />
+          <root word="تَشْكُرُونَ" root="ش - ك - ر" meaning="to recognize blessings, show gratitude through action" />
+        </roots>
+      </arabicAnchor>
+    </pillar>
+  </pillars>
+
+  <checklist>
+    <item id="chk-1">Review at least one Sīrah milestone, source citation, or Arabic root entry.</item>
+    <item id="chk-2">Engage with one scientific, historical, or doctrinal study module.</item>
+    <item id="chk-3">Apply a practical lesson of integrity, patience, or stewardship in daily life.</item>
+    <item id="chk-4">Reflect on a Qur'anic passage with its triconsonantal root meanings.</item>
+    <item id="chk-5">Share a verified insight or offer constructive help to family or community.</item>
+  </checklist>
+
+  <quiz>
+    <question correct="1">
+      <prompt>What is the triconsonantal root of the term Al-Tamkīn (التَّمْكِين), signifying firm establishment and responsible capacity?</prompt>
+      <option>ك - و - ن (k-w-n)</option>
+      <option>م - ك - ن (m-k-n)</option>
+      <option>ح - ك - م (ḥ-k-m)</option>
+      <explanation>Al-Tamkīn derives from the root م - ك - ن (m-k-n), denoting firm grounding, capability, and stewardship (as in Qur'ān 7:10 and 24:55).</explanation>
+    </question>
+    <question correct="0">
+      <prompt>In Qur'ān 17:36, which three faculties are explicitly mentioned as accountable for pursuing verified knowledge?</prompt>
+      <option>Hearing (al-sam'), sight (al-baṣar), and the discerning heart (al-fu'ād)</option>
+      <option>Wealth, lineage, and eloquence</option>
+      <option>Strength, speed, and memory alone</option>
+      <explanation>Qur'ān 17:36 states: "Indeed, the hearing, the sight, and the heart—about all those one will be questioned."</explanation>
+    </question>
+    <question correct="2">
+      <prompt>How does Pillar 04 define authentic Tawakkul (reliance upon Allah)?</prompt>
+      <option>Abandoning preparation and waiting passively</option>
+      <option>Relying solely on material effort while ignoring spiritual anchoring</option>
+      <option>Combining diligent, responsible practical effort with trust in Allah's wisdom</option>
+      <explanation>In classical prophetic teaching ("Tie your camel and trust in Allah"), tawakkul pairs thorough preparation with serene reliance.</explanation>
+    </question>
+  </quiz>
+</alTamkeen>

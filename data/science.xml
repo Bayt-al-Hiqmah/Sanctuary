@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scienceHub>
+  <humanOrigins>
+    <stage index="0" era="c. 7–4 Ma (Late Miocene)" region="East &amp; Central Africa">
+      <title>Early Hominin Divergence &amp; Bipedal Experimentation</title>
+      <arabicTitle>نَشْأَةُ أَوَّلِيَّاتِ الإِنْسَانِ وَالثَّنَائِيَّةِ</arabicTitle>
+      <summary>Fossil hominins such as Sahelanthropus, Orrorin, and Ardipithecus show early shifts in foramen magnum position, pelvic/limb anatomy, and mixed woodland-to-savanna habitats.</summary>
+      <keyTakeaway>Bipedal locomotion emerged early and mosaically alongside arboreal capabilities rather than in a single linear step.</keyTakeaway>
+      <evidence>
+        <item>
+          <tag>Anatomy</tag>
+          <heading>Foramen Magnum &amp; Postcranial Clues</heading>
+          <detail>Cranial base orientation and limb proportions indicate habitual or facultative upright posture in forested and mosaic environments.</detail>
+          <ref>Paleoanthropology &amp; Functional Morphology</ref>
+        </item>
+        <item>
+          <tag>Environment</tag>
+          <heading>Late Miocene Habitat Shifts</heading>
+          <detail>Sedimentary and isotopic records point to mosaic ecosystems of woodlands, riverine corridors, and open grasslands.</detail>
+          <ref>Geochronology &amp; Paleoecology</ref>
+        </item>
+        <item>
+          <tag>Method</tag>
+          <heading>Radiometric &amp; Stratigraphic Dating</heading>
+          <detail>Volcanic ash layers (such as argon-argon dating) and faunal correlation constrain late Miocene ages.</detail>
+          <ref>Earth &amp; Planetary Geochronology</ref>
+        </item>
+      </evidence>
+    </stage>
+
+    <stage index="1" era="c. 4–2 Ma (Pliocene)" region="Eastern &amp; Southern Africa">
+      <title>Australopithecus &amp; Habitual Terrestrial Bipedalism</title>
+      <arabicTitle>الأُسْتْرَالُوبِيثِكُسُ وَالمَشْيُ عَلَى قَدَمَيْنِ</arabicTitle>
+      <summary>Species like Australopithecus afarensis and Australopithecus africanus combine well-adapted bipedal pelvis/foot traits with modest brain volumes (~400–500 cm³).</summary>
+      <keyTakeaway>Efficient bipedalism preceded major encephalization (brain expansion) in the hominin lineage.</keyTakeaway>
+      <evidence>
+        <item>
+          <tag>Locomotion</tag>
+          <heading>Pelvic Basin, Knee Angle &amp; Foot Arches</heading>
+          <detail>Shortened iliac blades, valgus knee alignment, and arched feet reflect efficient upright walking alongside retained climbing traits.</detail>
+          <ref>Comparative Osteology; Laetoli Trackways</ref>
+        </item>
+        <item>
+          <tag>Encephalization</tag>
+          <heading>Modest Cranial Capacity</heading>
+          <detail>Brain sizes remained close to living great apes even as bipedal posture became routine.</detail>
+          <ref>Endocranial Volume Studies</ref>
+        </item>
+        <item>
+          <tag>Diet &amp; Ecology</tag>
+          <heading>Enamel Microwear &amp; Stable Isotopes</heading>
+          <detail>Dental wear and carbon isotopes reveal varied diets combining fruits, leaves, and tougher or C4-linked resources.</detail>
+          <ref>Dental Anthropology &amp; Isotopic Geochemistry</ref>
+        </item>
+      </evidence>
+    </stage>
+
+    <stage index="2" era="c. 2.8–0.3 Ma (Pleistocene)" region="Africa &amp; Eurasia">
+      <title>Emergence of Genus Homo, Stone Tools &amp; Dispersals</title>
+      <arabicTitle>ظُهُورُ جِنْسِ هُومُو وَالأَدَوَاتُ الحَجَرِيَّةُ</arabicTitle>
+      <summary>Early Homo, Homo erectus, and archaic hominins show expanding brain sizes, Oldowan and Acheulean stone tool industries, controlled fire use, and dispersals out of Africa.</summary>
+      <keyTakeaway>Technological innovation, dietary shifts, and ecological adaptability enabled wider geographic ranges across Africa and Eurasia.</keyTakeaway>
+      <evidence>
+        <item>
+          <tag>Material Culture</tag>
+          <heading>Oldowan Flakes &amp; Acheulean Handaxes</heading>
+          <detail>Systematic percussion flaking and symmetrical bifaces demonstrate planning, raw-material selection, and transmitted craft skill.</detail>
+          <ref>Lithic Archaeology</ref>
+        </item>
+        <item>
+          <tag>Range &amp; Climate</tag>
+          <heading>Glacial-Interglacial Cycles &amp; Dispersals</heading>
+          <detail>Pleistocene climate oscillations reshaped coastlines, vegetation belts, and hominin migration corridors.</detail>
+          <ref>Quaternary Paleoclimate</ref>
+        </item>
+        <item>
+          <tag>Fire &amp; Processing</tag>
+          <heading>Thermal Control &amp; Food Processing</heading>
+          <detail>Hearths, stone tools, and cooking/processing expanded nutrient extraction, warmth, and social gathering.</detail>
+          <ref>Archaeobotany &amp; Zooarchaeology</ref>
+        </item>
+      </evidence>
+    </stage>
+
+    <stage index="3" era="c. 300–50 ka (Middle to Late Pleistocene)" region="Africa, Eurasia &amp; Global">
+      <title>Homo sapiens Emergence, Symbolic Culture &amp; Global Dispersal</title>
+      <arabicTitle>نَشْأَةُ الإِنْسَانِ العَاقِلِ وَالثَّقَافَةُ الرَّمْزِيَّةُ</arabicTitle>
+      <summary>Anatomically and behaviorally modern Homo sapiens appear across Africa with complex composite tools, pigment use, symbolic expression, and population dispersals across continents.</summary>
+      <keyTakeaway>Genomic, fossil, and archaeological lines converge on deep African roots alongside complex late-Pleistocene cultural and demographic dynamics.</keyTakeaway>
+      <evidence>
+        <item>
+          <tag>Fossil &amp; Genomic Record</tag>
+          <heading>Pan-African Origins &amp; Population Genetics</heading>
+          <detail>Early Homo sapiens fossils (such as Jebel Irhoud and East/Southern African sites) paired with nuclear and mitochondrial genetics trace deep ancestry.</detail>
+          <ref>Paleoanthropology &amp; Population Genomics</ref>
+        </item>
+        <item>
+          <tag>Symbolism &amp; Cognition</tag>
+          <heading>Engraved Ochre, Beads, Art &amp; Language Capacity</heading>
+          <detail>Symbolic artifacts, long-distance exchange networks, and nuanced social learning mark behavioral modernity.</detail>
+          <ref>Cognitive &amp; Symbolic Archaeology</ref>
+        </item>
+        <item>
+          <tag>Reflection &amp; Adab</tag>
+          <heading>Empirical Inquiry Within a Tawḥīdī Worldview</heading>
+          <detail>Scientific investigation examines natural mechanisms and timelines while grounding human dignity, purpose, and moral responsibility in revelation.</detail>
+          <ref>Bayt al-Hikmah Integration Framework</ref>
+        </item>
+      </evidence>
+    </stage>
+  </humanOrigins>
+
+  <astronomy>
+    <topic id="coordinates" badge="Sky Mechanics • Celestial Sphere" title="Celestial Coordinates, Ecliptic &amp; Seasonal Visibility">
+      <arabicTitle>الإِحْدَاثِيَّاتُ السَّمَاوِيَّةُ وَدَائِرَةُ البُرُوجِ</arabicTitle>
+      <summary>Understanding how Earth's axial tilt (~23.4°), rotation, and orbit produce apparent star paths, ecliptic motion, solstices, equinoxes, and lunar phases.</summary>
+      <points>
+        <point label="Right Ascension &amp; Declination">Equatorial coordinates anchored to the celestial equator and poles, independent of local horizon tilt.</point>
+        <point label="Ecliptic &amp; Axial Tilt">The apparent annual path of the Sun across the background stars, driving seasonal day-length and solar altitude shifts.</point>
+        <point label="Lunar Cycle (Hilāl)">Synodic lunar months (~29.53 days) governed by the Moon's orbital phase relative to the Sun and observer horizon.</point>
+      </points>
+    </topic>
+    <topic id="instruments" badge="Observational Heritage • Classical to Modern" title="From Astrolabes &amp; Zij Tables to Modern Telescopes">
+      <arabicTitle>مِنَ الأَسْطُرْلَابِ إِلَى المَرَاصِدِ الحَدِيثَةِ</arabicTitle>
+      <summary>Classical Islamic astronomers refined spherical trigonometry, planetary models, and observatory instrumentation—laying mathematical and observational foundations used across centuries.</summary>
+      <points>
+        <point label="Planispheric Astrolabe">Analog star-map and altitude calculator used for timekeeping, latitude determination, and astronomical observation.</point>
+        <point label="Zīj &amp; Trigonometry">Systematic astronomical handbooks and sine/tangent tables advancing angular measurement and eclipse/planetary calculations.</point>
+        <point label="Modern Spectroscopy &amp; Space">Optical, radio, and space-based observatories probing exoplanets, stellar lifecycles, and cosmic structure.</point>
+      </points>
+    </topic>
+  </astronomy>
+
+  <quiz>
+    <question correct="1">
+      <prompt>In paleoanthropology, what does evidence from early hominins like Australopithecus indicate about bipedalism and brain size?</prompt>
+      <option>Brain size doubled before upright walking appeared</option>
+      <option>Bipedal traits appeared before major brain expansion (encephalization)</option>
+      <option>Bipedalism only emerged after written language</option>
+      <explanation>Fossil anatomy and trackways show habitual upright walking emerged well before the substantial brain expansion seen later in Homo.</explanation>
+    </question>
+    <question correct="0">
+      <prompt>What is the approximate length of a synodic lunar month (from one new moon to the next)?</prompt>
+      <option>About 29.53 days</option>
+      <option>Exactly 31.00 days</option>
+      <option>About 14.00 days</option>
+      <explanation>A synodic month—the cycle of lunar phases relative to the Sun—averages roughly 29.53 days.</explanation>
+    </question>
+    <question correct="2">
+      <prompt>How does Bayt al-Hikmah approach empirical science alongside classical Islamic scholarship?</prompt>
+      <option>By treating scientific observation as irrelevant to human reflection</option>
+      <option>By conflating provisional scientific hypotheses with unchangeable dogma</option>
+      <option>By using rigorous empirical methods while maintaining clear distinctions and reflection on creation's order</option>
+      <explanation>Bayt al-Hikmah values empirical evidence and geochronology on their own terms while fostering thoughtful reflection and intellectual honesty.</explanation>
+    </question>
+  </quiz>
+</scienceHub>

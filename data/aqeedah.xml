@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aqeedah_module id="comparative-aqeedah" version="1.0" default_lang="en">
+  <metadata>
+    <title en="Comparative 'Aqīdah &amp; Methodology" ar="العَقِيدَةُ وَالمَنَاهِجُ العِلْمِيَّة" />
+    <subtitle en="Foundations of Belief, Epistemology &amp; Methodological Frameworks" ar="أُصُولُ الإِيمَانِ وَقَوَاعِدُ الِاسْتِدْلَالِ" />
+    <eyebrow en="Foundations of Belief" ar="أُسُسُ العَقِيدَةِ الإِسْلَامِيَّة" />
+  </metadata>
+
+  <!-- TIER 1: DOCTRINAL SCHOOLS & METHODOLOGICAL TRADITIONS -->
+  <schools>
+    <school id="salafi-athari" order="1">
+      <badge en="School 01 • Atharī / Salafī Method" ar="المَنْهَجُ الأَثَرِيُّ" />
+      <name en="Atharī / Salafī Creedal Methodology" ar="العَقِيدَةُ الأَثَرِيَّةُ" />
+      <arabic_title>المَنْهَجُ الأَثَرِيُّ فِي الأَسْمَاءِ وَالصِّفَاتِ</arabic_title>
+      <summary en="Prioritizes explicit Qur'anic and authenticated Prophetic texts (naṣṣ) as understood by the early generations (al-salaf), affirming divine attributes without ta'ṭīl (negation) or tamthīl (likening to creation)." ar="يَقُومُ عَلَى تَقْدِيمِ النَّصِّ القُرْآنِيِّ وَالحَدِيثِ الصَّحِيحِ عَلَى فَهْمِ السَّلَفِ، وَإِثْبَاتِ الصِّفَاتِ مِنْ غَيْرِ تَعْطِيلٍ وَلَا تَمْثِيلٍ." />
+      <core_principles>
+        <principle en="Textual primacy of Qur'an and authentic Sunnah in matters of belief." ar="تَقْدِيمُ الكِتَابِ وَالسُّنَّةِ الصَّحِيحَةِ فِي بَابِ العَقِيدَةِ." />
+        <principle en="Affirming attributes as revealed while maintaining absolute transcendence (tanzīh) and non-resemblance (laysa ka-mithlihi shay')." ar="إِثْبَاتُ الصِّفَاتِ كَمَا وَرَدَتْ مَعَ التَّنْزِيهِ الكَامِلِ وَنَفْيِ المُمَاثَلَةِ." />
+        <principle en="Following the consensus and interpretive restraint of the early generations." ar="الالْتِزَامُ بِفَهْمِ القُرُونِ الأُولَى وَتَوَقِّي الخَوْضِ بِالرَّأْيِ المَحْضِ." />
+      </core_principles>
+      <key_terms>
+        <term name="Tawḥīd (تَوْحِيد)" desc_en="Affirming Allah's oneness in Lordship, worship, and names/attributes." desc_ar="إِفْرَادُ اللَّهِ تَعَالَى فِي الرُّبُوبِيَّةِ وَالأُلُوهِيَّةِ وَالأَسْمَاءِ وَالصِّفَاتِ." />
+        <term name="Tanzīh (تَنْزِيه)" desc_en="Exalting Allah above every imperfection or resemblance to created things." desc_ar="تَنْزِيهُ اللَّهِ عَنْ كُلِّ نَقْصٍ أَوْ مُشَابَهَةٍ لِلْمَخْلُوقَاتِ." />
+      </key_terms>
+    </school>
+
+    <school id="ashari-maturidi" order="2">
+      <badge en="School 02 • Ash'arī &amp; Māturīdī Kalām" ar="المَدْرَسَةُ الأَشْعَرِيَّةُ وَالمَاتُرِيدِيَّةُ" />
+      <name en="Ash'arī &amp; Māturīdī Theological Traditions" ar="العَقِيدَةُ الأَشْعَرِيَّةُ وَالمَاتُرِيدِيَّةُ" />
+      <arabic_title>أُصُولُ الدِّينِ وَالنَّظَرُ الكَلَامِيُّ</arabic_title>
+      <summary en="Classical Sunni theological schools that combine revealed scripture with systematic rational demonstration ('aql) to defend core doctrines against philosophical skepticism and anthropomorphism." ar="مَدْرَسَتَانِ كَلَامِيَّتَانِ سُنِّيَّتَانِ تَجْمَعَانِ بَيْنَ الدَّلِيلِ النَّقْلِيِّ وَالبُرْهَانِ العَقْلِيِّ لِدَفْعِ الشُّبَهِ وَالتَّشْبِيهِ." />
+      <core_principles>
+        <principle en="Harmony between sound reason ('aql) and authentic revelation (naql), with revelation guiding metaphysical certainty." ar="الِانْسِجَامُ بَيْنَ العَقْلِ السَّلِيمِ وَالنَّقْلِ الصَّحِيحِ مَعَ تَقْدِيمِ النَّقْلِ فِي الغَيْبِيَّاتِ." />
+        <principle en="Strict transcendence (tanzīh) paired with nuanced treatment of divine attributes and human acquisition (kasb)." ar="تَقْرِيرُ التَّنْزِيهِ وَبَيَانُ مَعَانِي الصِّفَاتِ وَمَسْأَلَةِ الكَسْبِ." />
+        <principle en="Structured refutation of extreme determinist (jabriyyah) and free-will (qadariyyah) positions." ar="التَّوَسُّطُ بَيْنَ الجَبْرِ المَحْضِ وَالقَدَرِ المُطْلَقِ." />
+      </core_principles>
+      <key_terms>
+        <term name="Kasb (كَسْب)" desc_en="Human moral responsibility and acquisition of actions created by Allah." desc_ar="اِكْتِسَابُ العَبْدِ لِفِعْلِهِ مَعَ كَوْنِ اللَّهِ خَالِقًا لِكُلِّ شَيْءٍ." />
+        <term name="Burhān (بُرْهَان)" desc_en="Demonstrative reasoning used to establish contingency and divine creatorhood." desc_ar="الِاسْتِدْلَالُ البُرْهَانِيُّ عَلَى حُدُوثِ العَالَمِ وَوُجُودِ الصَّانِعِ." />
+      </key_terms>
+    </school>
+
+    <school id="mu-tazili" order="3">
+      <badge en="School 03 • Mu'tazilī Rationalism" ar="المُعْتَزِلَةُ" />
+      <name en="Mu'tazilī Speculative Framework" ar="المَنْهَجُ الِاعْتِزَالِيُّ" />
+      <arabic_title>الأُصُولُ الخَمْسَةُ عِنْدَ المُعْتَزِلَةِ</arabic_title>
+      <summary en="Historically influential rationalist school organized around five core principles — notably Divine Unity (tawḥīd) and Divine Justice ('adl) — placing heavy emphasis on rational autonomy." ar="مَدْرَسَةٌ كَلَامِيَّةٌ تَارِيخِيَّةٌ تَقُومُ عَلَى الأُصُولِ الخَمْسَةِ وَأَبْرَزُهَا التَّوْحِيدُ وَالعَدْلُ وَتَقْدِيمُ النَّظَرِ العَقْلِيِّ." />
+      <core_principles>
+        <principle en="Elevating Divine Justice ('adl) so that Allah neither wills evil nor acts unjustly toward servants." ar="تَقْرِيرُ العَدْلِ الإِلَهِيِّ بِمَعْنَى أَنَّ اللَّهَ لَا يُرِيدُ القَبِيحَ وَلَا يَظْلِمُ أَحَدًا." />
+        <principle en="Interpreting anthropomorphic expressions metaphorically (majāz) to preserve strict unity." ar="حَمْلُ الظَّوَاهِرِ الإِيهَامِيَّةِ عَلَى المَجَازِ صَوْنًا لِمَعْنَى التَّوْحِيدِ." />
+        <principle en="Asserting human autonomy in creating voluntary actions as a basis for reward and punishment." ar="القَوْلُ بِخَلْقِ الإِنْسَانِ لِأَفْعَالِهِ الِاخْتِيَارِيَّةِ تَأْسِيسًا لِلثَّوَابِ وَالعِقَابِ." />
+      </core_principles>
+      <key_terms>
+        <term name="Al-'Adl (العَدْل)" desc_en="Central principle framing divine justice, moral accountability, and wisdom." desc_ar="أَحَدُ الأُصُولِ الخَمْسَةِ الَّتِي تَبْنِي عَلَيْهَا المُعْتَزِلَةُ قَوْلَهَا فِي الأَفْعَالِ وَالجَزَاءِ." />
+        <term name="Al-Wa'd wa al-Wa'īd (الوَعْدُ وَالوَعِيد)" desc_en="Doctrine of inevitable fulfillment of divine promise and warning." desc_ar="تَحَقُّقُ وَعْدِ اللَّهِ بِالثَّوَابِ وَوَعِيدِهِ بِالعِقَابِ لِمَنْ أَصَرَّ عَلَى الكَبِيرَةِ." />
+      </key_terms>
+    </school>
+  </schools>
+
+  <!-- TIER 2: COMPARATIVE MATRIX -->
+  <comparison_matrix>
+    <title en="Comparative Methodological Matrix" ar="مَقَارَنَةٌ مَنْهَجِيَّةٌ بَيْنَ المَدَارِسِ" />
+    <row dimension_en="Primary Epistemic Anchor" dimension_ar="المَرْجِعِيَّةُ المَعْرِفِيَّةُ"
+         col1_en="Qur'an &amp; authentic Sunnah understood via al-salaf" col2_en="Revealed scripture integrated with systematic rational proof" col3_en="Rational demonstration &amp; moral justice as primary lens" />
+    <row dimension_en="Treatment of Divine Attributes" dimension_ar="مَسْلَكُ الصِّفَاتِ"
+         col1_en="Affirmation without ta'ṭīl or tamthīl" col2_en="Tanzīh with structured rational &amp; textual analysis" col3_en="Strict unity emphasizing figurative/essential readings" />
+    <row dimension_en="Human Action &amp; Accountability" dimension_ar="أَفْعَالُ العِبَادِ وَالمَسْؤُولِيَّةُ"
+         col1_en="Real human agency within Allah's complete will and creation" col2_en="Kasb (acquisition) balancing divine creation with moral responsibility" col3_en="Human creation of voluntary acts grounding moral accountability" />
+  </comparison_matrix>
+
+  <!-- TIER 3: CONCEPT CHECK DRILL -->
+  <quiz>
+    <item id="cq1">
+      <question en="Which pair of principles sits at the center of the historical Mu'tazilī framework?" ar="أَيُّ أَصْلَيْنِ يُمَثِّلَانِ مِحْوَرًا رَئِيسًا فِي المَنْهَجِ الِاعْتِزَالِيِّ التَّارِيخِيِّ؟" />
+      <options>
+        <option index="0" en="Tawḥīd (Divine Unity) and Al-'Adl (Divine Justice)" ar="التَّوْحِيدُ وَالعَدْلُ" />
+        <option index="1" en="Abrogation (Naskh) and Analogical Deduction (Qiyās) alone" ar="النَّسْخُ وَالقِيَاسُ فَقَطْ" />
+        <option index="2" en="Rejection of all prophetic reports" ar="رَفْضُ جَمِيعِ الأَخْبَارِ النَّبَوِيَّةِ" />
+      </options>
+      <correct_index>0</correct_index>
+      <explanation en="Tawḥīd and Al-'Adl are the foundational pillars around which the five Mu'tazilī principles are structured." ar="التَّوْحِيدُ وَالعَدْلُ هُمَا الأَصْلَانِ المِحْوَرِيَّانِ لِلْأُصُولِ الخَمْسَةِ عِنْدَ المُعْتَزِلَةِ." />
+    </item>
+    <item id="cq2">
+      <question en="What does 'kasb' address in classical Sunni kalām discussions?" ar="مَا الَّذِي تُعَالِجُهُ مَسْأَلَةُ «الكَسْبِ» فِي مَبَاحِثِ الكَلَامِ السُّنِّيِّ؟" />
+      <options>
+        <option index="0" en="How human moral responsibility and choice relate to Allah's universal creation" ar="عَلَاقَةُ اخْتِيَارِ العَبْدِ وَمَسْؤُولِيَّتِهِ بِخَلْقِ اللَّهِ الشَّامِلِ" />
+        <option index="1" en="Astronomical calendar calculations" ar="حِسَابَاتُ التَّقْوِيمِ الفَلَكِيِّ" />
+        <option index="2" en="Arabic morphological verb patterns" ar="أَوْزَانُ الفِعْلِ فِي الصَّرْفِ العَرَبِيِّ" />
+      </options>
+      <correct_index>0</correct_index>
+      <explanation en="Kasb explains how a person acquires voluntary actions and bears accountability while Allah remains the Creator of all things." ar="الكَسْبُ يُبَيِّنُ كَيْفَ يَكْتَسِبُ العَبْدُ فِعْلَهُ وَيُحَاسَبُ عَلَيْهِ مَعَ كَوْنِ اللَّهِ خَالِقًا لِكُلِّ شَيْءٍ." />
+    </item>
+  </quiz>
+</aqeedah_module>

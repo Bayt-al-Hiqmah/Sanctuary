@@ -1,0 +1,654 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<seerahModule eraSpan="570 CE - 11 AH" totalMilestones="32">
+  <mapPins>
+    <pin id="makkah" name="Makkah" arabic="مَكَّةُ المُكَرَّمَة" x="378" y="345" color="#FBBF24" eras="pre,makkah,madinah" dx="8" dy="4">
+      <description>Birthplace of Prophet Muhammad (SAW), site of the Ka'bah, and first 13 years of prophethood.</description>
+    </pin>
+    <pin id="taif" name="Ta'if" arabic="الطَّائِف" x="408" y="358" color="#FBBF24" eras="makkah,madinah" dx="8" dy="6">
+      <description>Mountainous city southeast of Makkah visited after the Year of Sorrow (10th year of prophethood).</description>
+    </pin>
+    <pin id="abyssinia" name="Abyssinia" arabic="الحَبَشَة" x="198" y="422" color="#94A3B8" eras="makkah" dx="-52" dy="15">
+      <description>First migration destination across the Red Sea under the just rule of the Najashi (Ashamah).</description>
+    </pin>
+    <pin id="madinah" name="Madinah" arabic="المَدِينَةُ المُنَوَّرَة" x="344" y="232" color="#34D399" eras="madinah" dx="9" dy="4">
+      <description>Destination of the Hijrah (formerly Yathrib) and center of the Prophetic state for 10 years (1-11 AH).</description>
+    </pin>
+    <pin id="badr" name="Badr" arabic="بَدْر" x="312" y="264" color="#34D399" eras="madinah" dx="-34" dy="4">
+      <description>Site of the Battle of Badr in Ramadan 2 AH, distinguished in the Qur'an as Yawm al-Furqan.</description>
+    </pin>
+    <pin id="uhud" name="Uhud" arabic="أُحُد" x="346" y="214" color="#34D399" eras="madinah" dx="8" dy="-4">
+      <description>Mount Uhud north of Madinah, site of the Battle of Uhud in Shawwal 3 AH.</description>
+    </pin>
+    <pin id="hudaybiyyah" name="Hudaybiyyah" arabic="الحُدَيْبِيَّة" x="356" y="324" color="#34D399" eras="madinah" dx="10" dy="2">
+      <description>Site of the Treaty of Hudaybiyyah and Bay'at al-Ridwan in Dhu al-Qi'dah 6 AH.</description>
+    </pin>
+    <pin id="khaybar" name="Khaybar" arabic="خَيْبَر" x="364" y="192" color="#34D399" eras="madinah" dx="9" dy="3">
+      <description>Northern oasis settlement north of Madinah; expedition in Muharram 7 AH.</description>
+    </pin>
+    <pin id="mutah" name="Mu'tah" arabic="مُؤْتَة" x="282" y="126" color="#34D399" eras="madinah" dx="-45" dy="4">
+      <description>Levant borderland site of the Expedition of Mu'tah in Jumada al-Ula 8 AH.</description>
+    </pin>
+    <pin id="tabuk" name="Tabuk" arabic="تَبُوك" x="248" y="88" color="#34D399" eras="madinah" dx="-42" dy="4">
+      <description>Far northwestern frontier expedition in Rajab 9 AH.</description>
+    </pin>
+    <pin id="jerusalem" name="Al-Quds / Jerusalem" arabic="المَسْجِدُ الأَقْصَى" x="232" y="68" color="#FBBF24" eras="makkah" dx="-95" dy="-6">
+      <description>Destination of Al-Isra' and launching point of Al-Mi'raj in the Meccan period.</description>
+    </pin>
+    <pin id="hunayn" name="Hunayn" arabic="حُنَيْن" x="394" y="348" color="#34D399" eras="madinah" dx="10" dy="-6">
+      <description>Valley east of Makkah where the Battle of Hunayn took place shortly after the Conquest of Makkah in 8 AH.</description>
+    </pin>
+    <pin id="najd" name="Najd" arabic="نَجْد" x="530" y="210" color="#34D399" eras="madinah" dx="8" dy="4">
+      <description>Central Arabian plateau associated with delegations, covenants, and expeditions during the Medinan period.</description>
+    </pin>
+  </mapPins>
+
+  <milestones>
+    <milestone stop="1" era="pre" pinId="makkah" date="570 CE (Year of the Elephant)">
+      <title>Birth in Makkah &amp; Year of the Elephant</title>
+      <location>Makkah, Hejaz</location>
+      <summary>Born in the Year of the Elephant; raised under the care of Halimah al-Sa'diyyah, 'Abd al-Muttalib, and Abu Talib.</summary>
+      <ref category="Seerah &amp; Hadith">Ibn Hisham; Sahih Muslim</ref>
+      <sourceDetail>
+        <citation>Al-Sirah al-Nabawiyyah (Ibn Hisham); Sahih Muslim (Book of Virtues)</citation>
+        <note>Establishes lineage, early upbringing, and the historical landmark of the Year of the Elephant.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>وُلِدَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِمَكَّةَ فِي عَامِ الْفِيلِ</arabic>
+        <meaning>He (peace and blessings be upon him) was born in Makkah in the Year of the Elephant.</meaning>
+        <roots>
+          <root word="مَوْلِد / وُلِدَ" root="و - ل - د" meaning="Birth, parentage, and bringing forth offspring." />
+          <root word="بَلَد / بِلَاد" root="ب - ل - د" meaning="Land, town, or settled territory (such as Makkah)." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="2" era="pre" pinId="makkah" date="Before 610 CE (Youth)">
+      <title>Al-Sadiq Al-Amin &amp; Hilf al-Fudul</title>
+      <location>Makkah, Hejaz</location>
+      <summary>Renowned across Makkah for truthfulness and trust; participated in the virtuous pact of Hilf al-Fudul to defend the oppressed.</summary>
+      <ref category="Seerah &amp; Hadith">Ibn Hisham; Musnad Ahmad</ref>
+      <sourceDetail>
+        <citation>Al-Sirah al-Nabawiyyah (Ibn Hisham); Musnad Ahmad</citation>
+        <note>Demonstrates pre-prophetic civic ethics, justice for travelers and wronged individuals, and trusted character.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>كَانَ يُعْرَفُ فِي قَوْمِهِ بِالصَّادِقِ الْأَمِينِ</arabic>
+        <meaning>He was known among his people as the Truthful and the Trustworthy.</meaning>
+        <roots>
+          <root word="صَادِق / صِدْق" root="ص - د - ق" meaning="Truthfulness, sincerity, and correspondence with reality." />
+          <root word="أَمِين / أَمَانَة" root="أ - م - ن" meaning="Trustworthiness, security, and faithful stewardship." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="3" era="pre" pinId="makkah" date="~595 CE (Age ~25)">
+      <title>Marriage to Khadijah bint Khuwaylid (RA)</title>
+      <location>Makkah, Hejaz</location>
+      <summary>Married Khadijah (RA) after leading her trade caravan to ash-Sham with integrity; she became his foremost supporter and mother of his children (except Ibrahim).</summary>
+      <ref category="Hadith &amp; Seerah">Sahih al-Bukhari; Sahih Muslim</ref>
+      <sourceDetail>
+        <citation>Sahih al-Bukhari (Merits of the Helpers in Madinah); Sahih Muslim</citation>
+        <note>Marks a foundational household partnership built on mutual trust, counsel, and companionship.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>آمَنَتْ بِي حِينَ كَفَرَ النَّاسُ وَصَدَّقَتْنِي إِذْ كَذَّبَنِي النَّاسُ</arabic>
+        <meaning>She believed in me when people disbelieved, and she affirmed my truth when people called me a liar.</meaning>
+        <roots>
+          <root word="زَوْج / أَزْوَاج" root="ز - و - ج" meaning="Spouse, mate, or pair bound in companionship." />
+          <root word="نَصَرَ / نُصْرَة" root="ن - ص - ر" meaning="Support, assistance, and standing by in truth." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="4" era="pre" pinId="makkah" date="~605 CE (Age ~35)">
+      <title>Arbitration of the Black Stone (Al-Hajar al-Aswad)</title>
+      <location>Al-Masjid al-Haram, Makkah</location>
+      <summary>Resolved a clan dispute during the rebuilding of the Ka'bah by placing the Black Stone on a cloak so every clan shared the honor.</summary>
+      <ref category="Seerah">Ibn Hisham; Tabari</ref>
+      <sourceDetail>
+        <citation>Al-Sirah al-Nabawiyyah (Ibn Hisham); Tarikh al-Tabari</citation>
+        <note>Illustrates de-escalation, shared honor, and practical wisdom preventing bloodshed among Quraysh clans.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>رَضُوا بِهِ حَكَمًا فَوَضَعَهُ فِي ثَوْبٍ ثُمَّ رَفَعُوهُ جَمِيعًا</arabic>
+        <meaning>They were pleased with him as arbitrator, so he placed it on a garment and they raised it together.</meaning>
+        <roots>
+          <root word="حَكَم / حِكْمَة" root="ح - ك - م" meaning="Arbitration, judgment, and practical wisdom." />
+          <root word="صُلْح / إِصْلَاح" root="ص - ل - ح" meaning="Reconciliation, soundness, and setting matters right." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="5" era="makkah" pinId="makkah" date="Ramadan 610 CE (Age 40)">
+      <title>First Revelation in Cave Hira (Iqra')</title>
+      <location>Jabal al-Nur (Cave Hira), Makkah</location>
+      <summary>Received the opening verses of Surah al-'Alaq through Jibril (AS) during seclusion in Cave Hira; consoled and accompanied to Waraqah ibn Nawfal by Khadijah (RA).</summary>
+      <ref category="Quran &amp; Hadith">Quran 96:1-5; Sahih al-Bukhari 3</ref>
+      <sourceDetail>
+        <citation>Sahih al-Bukhari (How the Divine Revelation Started, Hadith 3); Quran 96:1-5</citation>
+        <note>Initiates the 23-year prophetic mission anchored in reading, knowledge, and the Creator.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ</arabic>
+        <meaning>Recite in the name of your Lord who created.</meaning>
+        <roots>
+          <root word="اقْرَأْ / قِرَاءَة" root="ق - ر - أ" meaning="Reading, reciting, and gathering words in utterance." />
+          <root word="خَلَقَ / خَلْق" root="خ - ل - ق" meaning="Creating, originating, and bringing into existence with proportion." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="6" era="makkah" pinId="makkah" date="610-613 CE (Years 1-3)">
+      <title>Private Call &amp; Dar al-Arqam</title>
+      <location>Makkah, Hejaz</location>
+      <summary>Quietly invited close companions and early converts to pure monotheism and prayer, gathering for instruction and fellowship at Dar al-Arqam.</summary>
+      <ref category="Seerah">Ibn Hisham; Ibn Sa'd</ref>
+      <sourceDetail>
+        <citation>Al-Sirah al-Nabawiyyah (Ibn Hisham); al-Tabaqat al-Kubra (Ibn Sa'd)</citation>
+        <note>Built an early core of believers grounded in faith, brotherhood, and study before public proclamation.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>فَاصْدَعْ بِمَا تُؤْمَرُ وَأَعْرِضْ عَنِ الْمُشْرِكِينَ</arabic>
+        <meaning>So declare openly what you are commanded and turn away from the polytheists.</meaning>
+        <roots>
+          <root word="دَعَا / دَعْوَة" root="د - ع - و" meaning="Calling, inviting, and summoning to a way or truth." />
+          <root word="صَدَعَ / صَدْع" root="ص - د - ع" meaning="Proclaiming openly and splitting through concealment." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="7" era="makkah" pinId="makkah" date="613 CE (Year 3/4)">
+      <title>Public Proclamation at Mount Safa &amp; Rising Opposition</title>
+      <location>Mount Safa, Makkah</location>
+      <summary>Called Quraysh publicly from Mount Safa to worship Allah alone; early followers faced social pressure, verbal mockery, and persecution.</summary>
+      <ref category="Quran &amp; Hadith">Quran 15:94; Sahih al-Bukhari</ref>
+      <sourceDetail>
+        <citation>Sahih al-Bukhari (Commentary on Surah al-Hijr); Ibn Hisham</citation>
+        <note>Marks the transition from private instruction to open public monotheistic witness in Makkah.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>أَرَأَيْتُمْ لَوْ أَخْبَرْتُكُمْ أَنَّ خَيْلًا تَخْرُجُ بِسَفْحِ هَذَا الْجَبَلِ أَكُنْتُمْ مُصَدِّقِيَّ</arabic>
+        <meaning>What do you think if I told you that horsemen were emerging from the base of this mountain—would you believe me?</meaning>
+        <roots>
+          <root word="أَنْذَرَ / نَذِير" root="ن - ذ - ر" meaning="Warning clearly and alerting to consequence." />
+          <root word="صَبَرَ / صَبْر" root="ص - ب - ر" meaning="Steadfastness, endurance, and composure under trial." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="8" era="makkah" pinId="abyssinia" date="615 CE (Year 5)">
+      <title>First Hijrah to Abyssinia (Al-Habashah)</title>
+      <location>Abyssinia (Across the Red Sea)</location>
+      <summary>A group of Muslims migrated to Abyssinia seeking sanctuary under the Christian ruler al-Najashi (Ashamah), where Ja'far ibn Abi Talib articulated core Islamic teachings.</summary>
+      <ref category="Seerah &amp; Hadith">Ibn Hisham; Musnad Ahmad</ref>
+      <sourceDetail>
+        <citation>Al-Sirah al-Nabawiyyah (Ibn Hisham); Musnad Ahmad</citation>
+        <note>Highlights cross-faith refuge, just governance, and peaceful diplomatic articulation of belief.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>إِنَّ بِهَا مَلِكًا لَا يُظْلَمُ عِنْدَهُ أَحَدٌ</arabic>
+        <meaning>Indeed, in it there is a king with whom no one is wronged.</meaning>
+        <roots>
+          <root word="هَاجَرَ / هِجْرَة" root="ه - ج - ر" meaning="Migrating or departing from harm toward safety and duty." />
+          <root word="عَدَلَ / عَدْل" root="ع - د - ل" meaning="Justice, fairness, and uprightness." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="9" era="makkah" pinId="makkah" date="616-619 CE (Years 7-10)">
+      <title>Boycott in Shi'b Abi Talib</title>
+      <location>Shi'b Abi Talib, Makkah</location>
+      <summary>Banu Hashim and Banu al-Muttalib endured a severe social and economic boycott for roughly three years until covenant-breakers annulled the unjust pact.</summary>
+      <ref category="Seerah">Ibn Hisham; Ibn Sa'd</ref>
+      <sourceDetail>
+        <citation>Al-Sirah al-Nabawiyyah (Ibn Hisham); al-Tabaqat al-Kubra (Ibn Sa'd)</citation>
+        <note>Tests collective solidarity, kinship loyalty, and endurance through scarcity.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا</arabic>
+        <meaning>And hold firmly to the rope of Allah all together and do not become divided.</meaning>
+        <roots>
+          <root word="حَاصَرَ / حِصَار" root="ح - ص - ر" meaning="Encircling, besieging, or restricting access." />
+          <root word="وَفَاء / وَفِيّ" root="و - ف - ي" meaning="Fulfilling pledges and remaining loyal to a covenant." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="10" era="makkah" pinId="makkah" date="619 CE (Year 10)">
+      <title>'Am al-Huzn (Year of Sorrow): Loss of Khadijah &amp; Abu Talib</title>
+      <location>Makkah, Hejaz</location>
+      <summary>Lost his beloved wife Khadijah (RA) and his protective uncle Abu Talib within a short span, intensifying personal grief and vulnerability in Makkah.</summary>
+      <ref category="Seerah &amp; Hadith">Ibn Hisham; Sahih al-Bukhari</ref>
+      <sourceDetail>
+        <citation>Al-Sirah al-Nabawiyyah (Ibn Hisham); Sahih al-Bukhari</citation>
+        <note>A profound human turning point combining personal bereavement with shifting tribal protection.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>إِنَّمَا أَشْكُو بَثِّي وَحُزْنِي إِلَى اللَّهِ</arabic>
+        <meaning>I only complain of my grief and sorrow to Allah.</meaning>
+        <roots>
+          <root word="حَزِنَ / حُزْن" root="ح - ز - ن" meaning="Sorrow, grief, and heaviness of heart." />
+          <root word="رَحِمَ / رَحْمَة" root="ر - ح - م" meaning="Mercy, tenderness, and compassionate care." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="11" era="makkah" pinId="taif" date="619 CE (Shawwal, Year 10)">
+      <title>Journey to Ta'if &amp; Return Under Protection</title>
+      <location>Ta'if, Hejaz</location>
+      <summary>Traveled to Ta'if to seek support for the message; met with hostility there, yet responded with patience and prayer before returning to Makkah under Mut'im ibn 'Adi's protection.</summary>
+      <ref category="Hadith &amp; Seerah">Sahih al-Bukhari 3231; Ibn Hisham</ref>
+      <sourceDetail>
+        <citation>Sahih al-Bukhari (Beginning of Creation, Hadith 3231); Ibn Hisham</citation>
+        <note>Exemplifies restraint, hope for future generations, and composure in moments of rejection.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>إِنْ لَمْ يَكُنْ بِكَ غَضَبٌ عَلَيَّ فَلَا أُبَالِي</arabic>
+        <meaning>So long as You are not angry with me, I do not care [what hardship I face].</meaning>
+        <roots>
+          <root word="حَلُمَ / حِلْم" root="ح - ل - م" meaning="Forbearance, self-restraint, and calm dignity." />
+          <root word="عَفَا / عَفْو" root="ع - ف - و" meaning="Pardoning, overlooking fault, and erasing blame." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="12" era="makkah" pinId="jerusalem" date="~620-621 CE (Pre-Hijrah)">
+      <title>Al-Isra' wal-Mi'raj &amp; The Five Daily Prayers</title>
+      <location>Makkah to Al-Masjid al-Aqsa &amp; The Heavens</location>
+      <summary>Night journey from al-Masjid al-Haram to al-Masjid al-Aqsa in Jerusalem, followed by ascension through the heavens and the obligation of the five daily prayers (Salah).</summary>
+      <ref category="Quran &amp; Hadith">Quran 17:1; Sahih al-Bukhari 349; Sahih Muslim 162</ref>
+      <sourceDetail>
+        <citation>Quran 17:1; Sahih al-Bukhari (Hadith 349); Sahih Muslim (Hadith 162)</citation>
+        <note>Connects Makkah and Jerusalem in sacred geography and anchors daily devotional discipline.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى</arabic>
+        <meaning>Glory be to the One who took His servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa.</meaning>
+        <roots>
+          <root word="سَرَى / أَسْرَى" root="س - ر - ي" meaning="Traveling or journeying by night." />
+          <root word="عَرَجَ / مِعْرَاج" root="ع - ر - ج" meaning="Ascending or rising upward by steps/way." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="13" era="makkah" pinId="makkah" date="620-622 CE (Years 11-13)">
+      <title>First &amp; Second Pledges of al-'Aqabah</title>
+      <location>al-'Aqabah (Mina), near Makkah</location>
+      <summary>Pilgrims from Yathrib (Madinah) embraced Islam and pledged allegiance at al-'Aqabah, inviting the Prophet (SAW) and Muslims to Yathrib and appointing twelve leaders (Nuqaba').</summary>
+      <ref category="Hadith &amp; Seerah">Sahih al-Bukhari; Ibn Hisham</ref>
+      <sourceDetail>
+        <citation>Sahih al-Bukhari (Virtues of the Helpers); Ibn Hisham</citation>
+        <note>Establishes the civic bridge between Makkah and Yathrib that enabled the Hijrah.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>بَايَعْنَا رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى السَّمْعِ وَالطَّاعَةِ</arabic>
+        <meaning>We pledged allegiance to the Messenger of Allah (peace and blessings be upon him) to listen and obey.</meaning>
+        <roots>
+          <root word="بَايَعَ / بَيْعَة" root="ب - ي - ع" meaning="Pledging allegiance or entering a binding covenant." />
+          <root word="نَقِيب / نُقَبَاء" root="ن - ق - ب" meaning="Appointed representative, leader, or trustee of a group." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="14" era="madinah" pinId="madinah" date="Rabi' al-Awwal 1 AH (622 CE)">
+      <title>The Hijrah to Yathrib (Madinah) &amp; Quba'</title>
+      <location>Makkah to Quba' &amp; Madinah</location>
+      <summary>Migrated with Abu Bakr al-Siddiq (RA), pausing at Quba' to establish Masjid Quba' before arriving in Madinah where the Ansar welcomed him.</summary>
+      <ref category="Quran &amp; Hadith">Quran 9:40; Sahih al-Bukhari 3906</ref>
+      <sourceDetail>
+        <citation>Quran 9:40; Sahih al-Bukhari (Merits of the Helpers in Madinah, Hadith 3906)</citation>
+        <note>Marks the start of the Hijri calendar and the transition from a persecuted minority to a settled community.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا</arabic>
+        <meaning>Do not grieve; indeed Allah is with us.</meaning>
+        <roots>
+          <root word="هَاجَرَ / مُهَاجِر" root="ه - ج - ر" meaning="One who migrates for the sake of faith and safety." />
+          <root word="نَصَرَ / أَنْصَار" root="ن - ص - ر" meaning="Helpers and supporters who host and assist." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="15" era="madinah" pinId="madinah" date="1 AH (622 CE)">
+      <title>Building the Mosque, Brotherhood (Mu'akhah) &amp; Charter of Madinah</title>
+      <location>Madinah, Hejaz</location>
+      <summary>Constructed al-Masjid al-Nabawi as a center of worship and community life, bonded Muhajirun and Ansar in brotherhood, and established mutual civic obligations in Madinah.</summary>
+      <ref category="Hadith &amp; Seerah">Sahih al-Bukhari; Ibn Hisham</ref>
+      <sourceDetail>
+        <citation>Sahih al-Bukhari; Al-Sirah al-Nabawiyyah (Ibn Hisham)</citation>
+        <note>Combines spiritual sanctuary, social solidarity, and structured civic coexistence among diverse groups.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>أَفْشُوا السَّلَامَ وَأَطْعِمُوا الطَّعَامَ وَصِلُوا الْأَرْحَامَ</arabic>
+        <meaning>Spread peace (greetings), feed people, and uphold ties of kinship.</meaning>
+        <roots>
+          <root word="آخَى / مُؤَاخَاة" root="أ - خ - و" meaning="Fraternity, brotherhood, and mutual support." />
+          <root word="عَهِدَ / عَهْد" root="ع - ه - د" meaning="Covenant, treaty, and solemn civic commitment." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="16" era="madinah" pinId="madinah" date="Sha'ban 2 AH (624 CE)">
+      <title>Change of the Qiblah Toward the Ka'bah</title>
+      <location>Madinah, Hejaz</location>
+      <summary>Direction of prayer shifted from Jerusalem (Bayt al-Maqdis) toward al-Masjid al-Haram in Makkah, affirming continuity with Prophet Ibrahim (AS) and distinct communal identity.</summary>
+      <ref category="Quran &amp; Hadith">Quran 2:142-144; Sahih al-Bukhari 40</ref>
+      <sourceDetail>
+        <citation>Quran 2:142-144; Sahih al-Bukhari (Faith, Hadith 40)</citation>
+        <note>A pivotal spiritual and historical orientation toward the ancient monotheistic sanctuary of Makkah.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ</arabic>
+        <meaning>So turn your face toward al-Masjid al-Haram.</meaning>
+        <roots>
+          <root word="قَبَلَ / قِبْلَة" root="ق - ب - ل" meaning="Direction faced in prayer or orientation." />
+          <root word="وَلَّى / تَوْلِيَة" root="و - ل - ي" meaning="Turning toward a direction or assuming leadership." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="17" era="madinah" pinId="badr" date="17 Ramadan 2 AH (624 CE)">
+      <title>Battle of Badr (Yawm al-Furqan)</title>
+      <location>Badr, southwest of Madinah</location>
+      <summary>A small force of roughly 313 Muslims prevailed against a much larger Quraysh army at the wells of Badr following supplication and disciplined ranks.</summary>
+      <ref category="Quran &amp; Hadith">Quran 3:123; Quran 8:9-19; Sahih al-Bukhari</ref>
+      <sourceDetail>
+        <citation>Quran 8:9-19; Sahih al-Bukhari (Military Expeditions)</citation>
+        <note>Preserved the nascent Medinan community and demonstrated reliance on Allah paired with preparation.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَاسْتَجَابَ لَكُمْ</arabic>
+        <meaning>When you sought relief/help from your Lord, so He answered you.</meaning>
+        <roots>
+          <root word="فَرَقَ / فُرْقَان" root="ف - ر - ق" meaning="Criterion that distinguishes truth from falsehood." />
+          <root word="نَصَرَ / نَصْر" root="ن - ص - ر" meaning="Victory, aid, and divine help." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="18" era="madinah" pinId="uhud" date="Shawwal 3 AH (625 CE)">
+      <title>Battle of Uhud</title>
+      <location>Mount Uhud, north of Madinah</location>
+      <summary>Faced Quraysh near Mount Uhud; early tactical advantage shifted after archers left their post on the ridge, bringing heavy sacrifice and lessons in obedience and resilience.</summary>
+      <ref category="Quran &amp; Hadith">Quran 3:152-179; Sahih al-Bukhari</ref>
+      <sourceDetail>
+        <citation>Quran 3:152-179; Sahih al-Bukhari (Military Expeditions)</citation>
+        <note>Teaches strategic discipline, steadfastness after setbacks, and forgiveness toward companions.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنْتُمُ الْأَعْلَوْنَ إِنْ كُنْتُمْ مُؤْمِنِينَ</arabic>
+        <meaning>Do not weaken and do not grieve, for you will be superior if you are [true] believers.</meaning>
+        <roots>
+          <root word="ثَبَتَ / ثَبَات" root="ث - ب - ت" meaning="Firmness, constancy, and standing ground." />
+          <root word="شَهِدَ / شَهِيد" root="ش - ه - د" meaning="Witness and one who bears ultimate testimony." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="19" era="madinah" pinId="madinah" date="Shawwal 5 AH (627 CE)">
+      <title>Battle of the Trench (Al-Khandaq / Al-Ahzab)</title>
+      <location>Northern outskirts of Madinah</location>
+      <summary>Following Salman al-Farisi's (RA) counsel, Muslims dug a defensive trench around exposed approaches of Madinah as confederate forces besieged the city through severe cold and wind.</summary>
+      <ref category="Quran &amp; Hadith">Quran 33:9-25; Sahih al-Bukhari</ref>
+      <sourceDetail>
+        <citation>Quran 33:9-25; Sahih al-Bukhari (Military Expeditions)</citation>
+        <note>Showcases cross-cultural strategic innovation, shared labor, and endurance during coalition siege.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>وَرَدَّ اللَّهُ الَّذِينَ كَفَرُوا بِغَيْظِهِمْ لَمْ يَنَالُوا خَيْرًا</arabic>
+        <meaning>And Allah repelled those who disbelieved in their rage, not having attained any good.</meaning>
+        <roots>
+          <root word="حَفَرَ / خَنْدَق" root="خ - ن - د - ق" meaning="Digging a trench or defensive ditch." />
+          <root word="شَاوَرَ / شُورَى" root="ش - و - ر" meaning="Mutual consultation and weighing counsel." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="20" era="madinah" pinId="hudaybiyyah" date="Dhu al-Qi'dah 6 AH (628 CE)">
+      <title>Treaty of Hudaybiyyah &amp; Bay'at al-Ridwan</title>
+      <location>al-Hudaybiyyah, near Makkah</location>
+      <summary>Set out for 'Umrah; pledged allegiance under the tree (Bay'at al-Ridwan) and concluded a ten-year truce at Hudaybiyyah that opened space for peace and outreach.</summary>
+      <ref category="Quran &amp; Hadith">Quran 48:1-29; Sahih al-Bukhari</ref>
+      <sourceDetail>
+        <citation>Quran 48:1-29; Sahih al-Bukhari (Conditions / Jihad)</citation>
+        <note>Demonstrates strategic patience, diplomacy, and long-term vision beyond immediate appearances.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>إِنَّا فَتَحْنَا لَكَ فَتْحًا مُبِينًا</arabic>
+        <meaning>Indeed, We have granted you a clear opening/conquest.</meaning>
+        <roots>
+          <root word="فَتَحَ / فَتْح" root="ف - ت - ح" meaning="Opening, resolution, or clear breakthrough." />
+          <root word="صَالَحَ / صُلْح" root="ص - ل - ح" meaning="Peace settlement and reconciliation." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="21" era="madinah" pinId="khaybar" date="Muharram 7 AH (628 CE)">
+      <title>Expedition of Khaybar</title>
+      <location>Khaybar, north of Madinah</location>
+      <summary>Secured the northern oasis of Khaybar after fortified resistance, ending a major source of coalition hostility and establishing sharecropping terms for local date orchards.</summary>
+      <ref category="Hadith &amp; Seerah">Sahih al-Bukhari; Sahih Muslim</ref>
+      <sourceDetail>
+        <citation>Sahih al-Bukhari; Sahih Muslim</citation>
+        <note>Stabilized the northern flank of Madinah and introduced structured agricultural stewardship.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>لَأُعْطِيَنَّ الرَّايَةَ غَدًا رَجُلًا يُحِبُّ اللَّهَ وَرَسُولَهُ</arabic>
+        <meaning>I will certainly give the banner tomorrow to a man who loves Allah and His Messenger.</meaning>
+        <roots>
+          <root word="رَايَة / لِوَاء" root="ر - ي - ي" meaning="Banner, standard, or rallying ensign." />
+          <root word="عَاهَدَ / عَهْد" root="ع - ه - د" meaning="Covenant, agreement, and obligation." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="22" era="madinah" pinId="makkah" date="7 AH (629 CE)">
+      <title>'Umrat al-Qada' (Fulfillment 'Umrah)</title>
+      <location>Al-Masjid al-Haram, Makkah</location>
+      <summary>Returned to Makkah under the terms of Hudaybiyyah to perform the fulfillment 'Umrah peacefully for three days while Quraysh watched from the surrounding hills.</summary>
+      <ref category="Hadith &amp; Seerah">Sahih al-Bukhari; Ibn Hisham</ref>
+      <sourceDetail>
+        <citation>Sahih al-Bukhari; Al-Sirah al-Nabawiyyah (Ibn Hisham)</citation>
+        <note>Restored peaceful pilgrimage access to the Ka'bah and showed calm discipline inside Makkah.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>لَتَدْخُلُنَّ الْمَسْجِدَ الْحَرَامَ إِنْ شَاءَ اللَّهُ آمِنِينَ</arabic>
+        <meaning>You will surely enter al-Masjid al-Haram, if Allah wills, in safety.</meaning>
+        <roots>
+          <root word="اعْتَمَرَ / عُمْرَة" root="ع - م - ر" meaning="Visiting, inhabiting, or performing the minor pilgrimage." />
+          <root word="أَمِنَ / آمِن" root="أ - م - ن" meaning="Safe, secure, and free from fear." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="23" era="madinah" pinId="mutah" date="Jumada al-Ula 8 AH (629 CE)">
+      <title>Expedition of Mu'tah</title>
+      <location>Mu'tah (Levant borderland)</location>
+      <summary>A small Muslim force faced vastly superior numbers at Mu'tah; after three successive commanders fell, Khalid ibn al-Walid (RA) executed an orderly disengagement preserving the force.</summary>
+      <ref category="Hadith &amp; Seerah">Sahih al-Bukhari 4269; Ibn Hisham</ref>
+      <sourceDetail>
+        <citation>Sahih al-Bukhari (Military Expeditions, Hadith 4269); Ibn Hisham</citation>
+        <note>Highlights chain-of-command resolve and tactical withdrawal to prevent wholesale loss.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>أَخَذَ الرَّايَةَ زَيْدٌ فَأُصِيبَ ثُمَّ جَعْفَرٌ ثُمَّ ابْنُ رَوَاحَةَ</arabic>
+        <meaning>Zayd took the banner and was struck, then Ja'far, then Ibn Rawahah.</meaning>
+        <roots>
+          <root word="أَمِير / إِمَارَة" root="أ - م - ر" meaning="Commander or entrusted leader." />
+          <root word="حَفِظَ / حِفْظ" root="ح - ف - ظ" meaning="Preserving, guarding, and keeping intact." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="24" era="madinah" pinId="makkah" date="Ramadan 8 AH (630 CE)">
+      <title>Conquest of Makkah (Fath Makkah) &amp; General Amnesty</title>
+      <location>Makkah, Hejaz</location>
+      <summary>Entered Makkah after treaty breach by Quraysh's allies, cleansed the Ka'bah of idols, and proclaimed broad amnesty ("Go, for you are free"), avoiding vengeance.</summary>
+      <ref category="Quran &amp; Hadith">Quran 110:1-3; Sahih al-Bukhari 4280</ref>
+      <sourceDetail>
+        <citation>Quran 110:1-3; Sahih al-Bukhari (Hadith 4280); Ibn Hisham</citation>
+        <note>A defining model of magnanimity, restraint in triumph, and restoration of pure monotheism at the Ka'bah.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>اذْهَبُوا فَأَنْتُمُ الطُّلَقَاءُ</arabic>
+        <meaning>Go, for you are the freed ones.</meaning>
+        <roots>
+          <root word="عَفَا / عَفْو" root="ع - ف - و" meaning="Forgiveness and sweeping aside retribution." />
+          <root word="طَلَقَ / طُلَقَاء" root="ط - ل - ق" meaning="Released and set free." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="25" era="madinah" pinId="hunayn" date="Shawwal 8 AH (630 CE)">
+      <title>Battle of Hunayn &amp; Siege of Ta'if</title>
+      <location>Valley of Hunayn &amp; Ta'if</location>
+      <summary>Regrouped after an initial ambush in the valley of Hunayn to win a decisive engagement against Hawazin and Thaqif, followed by operations around Ta'if and distribution of spoils.</summary>
+      <ref category="Quran &amp; Hadith">Quran 9:25-27; Sahih al-Bukhari; Sahih Muslim</ref>
+      <sourceDetail>
+        <citation>Quran 9:25-27; Sahih al-Bukhari; Sahih Muslim</citation>
+        <note>Reminded believers that victory comes from Allah rather than sheer numbers or overconfidence.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>ثُمَّ أَنْزَلَ اللَّهُ سَكِينَتَهُ عَلَىٰ رَسُولِهِ وَعَلَى الْمُؤْمِنِينَ</arabic>
+        <meaning>Then Allah sent down His tranquility upon His Messenger and upon the believers.</meaning>
+        <roots>
+          <root word="سَكَنَ / سَكِينَة" root="س - ك - ن" meaning="Tranquility, calm assurance, and inner stillness." />
+          <root word="أَلَّفَ / تَأْلِيف" root="أ - ل - ف" meaning="Reconciling hearts and uniting diverse groups." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="26" era="madinah" pinId="tabuk" date="Rajab 9 AH (630 CE)">
+      <title>Expedition of Tabuk</title>
+      <location>Tabuk, northwestern Arabia</location>
+      <summary>Marched north to Tabuk in intense heat and hardship in response to reported Byzantine frontier threats; no battle occurred, and treaties were arranged with local border tribes.</summary>
+      <ref category="Quran &amp; Hadith">Quran 9:117-118; Sahih al-Bukhari</ref>
+      <sourceDetail>
+        <citation>Quran 9:117-118; Sahih al-Bukhari (Military Expeditions)</citation>
+        <note>Tested sincere commitment, financial generosity, and truthful accountability among believers.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>لَقَدْ تَابَ اللَّهُ عَلَى النَّبِيِّ وَالْمُهَاجِرِينَ وَالْأَنْصَارِ الَّذِينَ اتَّبَعُوهُ فِي سَاعَةِ الْعُسْرَةِ</arabic>
+        <meaning>Allah has certainly turned in mercy to the Prophet and the Muhajirun and the Ansar who followed him in the hour of difficulty.</meaning>
+        <roots>
+          <root word="عَسُرَ / عُسْرَة" root="ع - س - ر" meaning="Hardship, difficulty, and straitened circumstances." />
+          <root word="تَابَ / تَوْبَة" root="ت - و - ب" meaning="Returning in repentance and acceptance of repentance." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="27" era="madinah" pinId="madinah" date="9 AH (630-631 CE)">
+      <title>'Am al-Wufud (Year of Delegations)</title>
+      <location>Madinah, Hejaz</location>
+      <summary>Received numerous tribal and regional delegations from across Arabia and beyond in Madinah, establishing agreements, instruction in faith, and administrative ties.</summary>
+      <ref category="Seerah &amp; Hadith">Ibn Sa'd; Sahih al-Bukhari</ref>
+      <sourceDetail>
+        <citation>al-Tabaqat al-Kubra (Ibn Sa'd); Sahih al-Bukhari</citation>
+        <note>Reflects broad diplomatic engagement and peaceful integration across the Arabian peninsula.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا</arabic>
+        <meaning>When the help of Allah and the opening come, and you see people entering the religion of Allah in multitudes.</meaning>
+        <roots>
+          <root word="وَفَدَ / وُفُود" root="و - ف - د" meaning="Arriving as a delegation or envoy." />
+          <root word="فَوْج / أَفْوَاج" root="ف - و - ج" meaning="Companies, groups, or multitudes." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="28" era="madinah" pinId="najd" date="2-10 AH (Medinan Era)">
+      <title>Outreach &amp; Covenants Across Najd and Central Arabia</title>
+      <location>Najd, Central Arabia</location>
+      <summary>Sent envoys, teachers, and expeditions across central Arabian clans and routes to deter raids, settle disputes, and communicate the message.</summary>
+      <ref category="Seerah &amp; Hadith">Ibn Hisham; Sahih al-Bukhari</ref>
+      <sourceDetail>
+        <citation>Al-Sirah al-Nabawiyyah (Ibn Hisham); Sahih al-Bukhari</citation>
+        <note>Connects the Hejaz coast and Madinah with interior Arabian clans and trade corridors.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>بَلِّغُوا عَنِّي وَلَوْ آيَةً</arabic>
+        <meaning>Convey from me even if it is a single verse.</meaning>
+        <roots>
+          <root word="بَلَّغَ / تَبْلِيغ" root="ب - ل - غ" meaning="Conveying, delivering, and reaching its intended recipient." />
+          <root word="حَفِظَ / مَحْفُوظ" root="ح - ف - ظ" meaning="Guarded, memorized, and preserved." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="29" era="madinah" pinId="madinah" date="Dhu al-Qi'dah - Dhu al-Hijjah 10 AH (632 CE)">
+      <title>The Farewell Pilgrimage (Hajjat al-Wada') &amp; Sermon at 'Arafah</title>
+      <location>Madinah, 'Arafah &amp; Makkah</location>
+      <summary>Performed the complete Hajj with tens of thousands of companions, delivering foundational principles on the sanctity of life, wealth, and honor, fair contracts, and family duties.</summary>
+      <ref category="Quran &amp; Hadith">Quran 5:3; Sahih Muslim 1218</ref>
+      <sourceDetail>
+        <citation>Sahih Muslim (Book of Pilgrimage, Hadith 1218); Quran 5:3</citation>
+        <note>Summarizes universal ethical and social principles before the completion of legislative revelation.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي</arabic>
+        <meaning>This day I have perfected for you your religion and completed My favor upon you.</meaning>
+        <roots>
+          <root word="كَمُلَ / أَكْمَلَ" root="ك - م - ل" meaning="Completing, perfecting, and bringing to fullness." />
+          <root word="حُرْمَة / حَرَام" root="ح - ر - م" meaning="Sacred inviolability and sanctity." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="30" era="madinah" pinId="madinah" date="Safar - Rabi' al-Awwal 11 AH (632 CE)">
+      <title>Final Illness &amp; Abu Bakr Leading the Prayer</title>
+      <location>Madinah, Hejaz</location>
+      <summary>Experienced final illness in the home of 'A'ishah (RA), advising care for the Ansar and instructing Abu Bakr al-Siddiq (RA) to lead the congregation in prayer.</summary>
+      <ref category="Hadith">Sahih al-Bukhari 4442; Sahih Muslim</ref>
+      <sourceDetail>
+        <citation>Sahih al-Bukhari (Military Expeditions, Hadith 4442); Sahih Muslim</citation>
+        <note>Signals leadership continuity in prayer and tender counsel to companions and household.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>مُرُوا أَبَا بَكْرٍ فَلْيُصَلِّ بِالنَّاسِ</arabic>
+        <meaning>Command Abu Bakr so that he leads the people in prayer.</meaning>
+        <roots>
+          <root word="صَلَّى / صَلَاة" root="ص - ل - و" meaning="Prayer, devotion, and supplication." />
+          <root word="وَصَّى / وَصِيَّة" root="و - ص - ي" meaning="Parting counsel, charge, or testament." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="31" era="madinah" pinId="madinah" date="12 Rabi' al-Awwal 11 AH (632 CE)">
+      <title>Passing of the Prophet (SAW) in Madinah</title>
+      <location>Madinah, Hejaz</location>
+      <summary>Passed away at age 63 in Madinah; Abu Bakr (RA) steadied the community with clarity on the finality of prophethood and the enduring message of the Qur'an.</summary>
+      <ref category="Quran &amp; Hadith">Quran 3:144; Sahih al-Bukhari 4454</ref>
+      <sourceDetail>
+        <citation>Sahih al-Bukhari (Hadith 4454); Quran 3:144</citation>
+        <note>Concludes the earthly life of the Prophet (SAW) at 63 years while anchoring the ummah in scripture and truth.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>مَا مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِنْ قَبْلِهِ الرُّسُلُ</arabic>
+        <meaning>Muhammad is not but a messenger; [other] messengers have passed on before him.</meaning>
+        <roots>
+          <root word="رَسَلَ / رَسُول" root="ر - س - ل" meaning="Messenger sent with a mission and message." />
+          <root word="بَلَّغَ / بَلَاغ" root="ب - ل - غ" meaning="Delivering and completing the trust of conveyance." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+
+    <milestone stop="32" era="madinah" pinId="madinah" date="11 AH (632 CE)">
+      <title>Burial in al-Masjid al-Nabawi &amp; Enduring Legacy</title>
+      <location>al-Masjid al-Nabawi, Madinah</location>
+      <summary>Buried in the chamber of 'A'ishah (RA) in Madinah, leaving an enduring legacy of scripture, authenticated Sunnah, moral character, and institutional continuity.</summary>
+      <ref category="Hadith &amp; Seerah">Sahih al-Bukhari; Ibn Hisham</ref>
+      <sourceDetail>
+        <citation>Sahih al-Bukhari; Al-Sirah al-Nabawiyyah (Ibn Hisham)</citation>
+        <note>Completes the 63-year chronological arc from birth in Makkah to burial in Madinah.</note>
+      </sourceDetail>
+      <arabicStudy>
+        <arabic>تَرَكْتُ فِيكُمْ مَا إِنِ اعْتَصَمْتُمْ بِهِ فَلَنْ تَضِلُّوا أَبَدًا كِتَابَ اللَّهِ وَسُنَّتِي</arabic>
+        <meaning>I have left among you that which, if you hold fast to it, you will never go astray: the Book of Allah and my Sunnah.</meaning>
+        <roots>
+          <root word="أَثَر / آثَار" root="أ - ث - ر" meaning="Trace, enduring imprint, or transmitted tradition." />
+          <root word="حِفْظ / مَحْفُوظ" root="ح - ف - ظ" meaning="Preservation and protection from loss." />
+        </roots>
+      </arabicStudy>
+    </milestone>
+  </milestones>
+</seerahModule>
